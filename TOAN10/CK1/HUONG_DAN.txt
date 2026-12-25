@@ -1,0 +1,14 @@
+GÓI CẬP NHẬT ĐỀ 06 – TOÁN 10 – CK1
+
+1. Chép thư mục DE06 vào TOAN10/CK1 trên GitHub.
+2. Thay index.html hiện tại trong TOAN10/CK1 bằng index.html trong gói này.
+3. Giữ nguyên các file PDF và README.txt hiện có.
+4. Sau khi commit, mở TOAN10/CK1/DE06/index.html.
+
+Thư mục DE06 có 4 chế độ:
+- Bài giảng
+- Luyện tập
+- Làm bài
+- Trình chiếu
+
+Đề không kết nối Google Sheets. Chế độ Làm bài tự chấm trên trình duyệt; đáp án nằm trong mã nguồn trang.
